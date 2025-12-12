@@ -1,0 +1,7 @@
+{
+  "name": "Ingredino - Product & Ingredient Analyzer",
+  "description": "Snap a photo of any product label (food, skincare, cosmetics) to instantly analyze ingredients, detect irritants, and get real-time safety insights using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
